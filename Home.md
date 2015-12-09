@@ -2,9 +2,9 @@ Welcome to the CANviaUSB wiki!
 
 ### Where to download the FTDI drivers from
 
-<li> Stop CANviaUSB and Disconnect the all CAN2USB Adapter from your PC</li>
+<li> Stop CANviaUSB and disconnect all CAN2USB adapter from your PC</li>
 <li> Download and install the <a href=http://www.ftdichip.com/Drivers/CDM/CDM20814_Setup.exe>D2XX direct drivers</a> from www.ftdichip.com</li>
-<li> Restart CANviaUSB </li>
+<li> Reconnect the adapter and restart CANviaUSB </li>
   
 ### How to use CANviaUSB Alpha with the Tiny-CAN Adapter from MHS Elektronik.
 CANviaUSB might not install all necessary/latest drivers to use the Tiny-CAN Adapter</p>
